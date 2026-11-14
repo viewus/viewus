@@ -43,7 +43,6 @@ export default function Footer() {
 
         <div className={styles.bottom}>
           <span>© {new Date().getFullYear()} {site.name}. All rights reserved.</span>
-          <span>Built with React, Vite &amp; TypeScript — deployed on GitHub Pages.</span>
         </div>
       </Container>
     </footer>

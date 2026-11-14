@@ -3,9 +3,9 @@ import { useEffect, useState } from 'react'
 type Theme = 'dark' | 'light'
 
 function getInitialTheme(): Theme {
-  if (typeof document === 'undefined') return 'dark'
+  if (typeof document === 'undefined') return 'light'
   const attr = document.documentElement.getAttribute('data-theme')
-  return attr === 'light' ? 'light' : 'dark'
+  return attr === 'dark' ? 'dark' : 'light'
 }
 
 export function useTheme() {

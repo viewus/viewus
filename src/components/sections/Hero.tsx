@@ -1,3 +1,5 @@
+import { useRef } from 'react'
+import type { MouseEvent } from 'react'
 import { motion } from 'framer-motion'
 import { site, stats } from '../../data'
 import Container from '../common/Container'
@@ -6,11 +8,20 @@ import AnimatedCounter from '../common/AnimatedCounter'
 import styles from './Hero.module.css'
 
 export default function Hero() {
+  const heroRef = useRef<HTMLElement>(null)
+
+  function handleMouseMove(e: MouseEvent<HTMLElement>) {
+    const el = heroRef.current
+    if (!el) return
+    const rect = el.getBoundingClientRect()
+    el.style.setProperty('--spot-x', `${e.clientX - rect.left}px`)
+    el.style.setProperty('--spot-y', `${e.clientY - rect.top}px`)
+  }
+
   return (
-    <section id="home" className={styles.hero}>
-      <div className={styles.glow} aria-hidden="true" />
-      <div className={styles.glowSecondary} aria-hidden="true" />
+    <section id="home" ref={heroRef} className={styles.hero} onMouseMove={handleMouseMove}>
       <div className={styles.gridOverlay} aria-hidden="true" />
+      <div className={styles.gridSpotlight} aria-hidden="true" />
       <Container className={styles.inner}>
         <motion.span
           className={styles.eyebrow}

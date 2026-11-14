@@ -1,7 +1,10 @@
 # Dependencies
 node_modules/
 
-# Build output (deployed separately to the gh-pages branch, not committed to main)
+# Build output — the real deployed output is docs/, which IS committed to
+# main (GitHub Pages serves main:/docs). `dist/` only exists if someone runs
+# a plain `vite build` without the project's outDir override; keep it ignored.
+dist/
 dist-ssr/
 
 # Env files

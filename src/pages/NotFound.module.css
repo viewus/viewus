@@ -13,10 +13,7 @@
   font-family: var(--font-mono);
   font-size: clamp(3rem, 10vw, 5rem);
   font-weight: 700;
-  background: var(--gradient-brand);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--color-accent);
 }
 
 .title {

@@ -10,17 +10,11 @@ import styles from './ProjectCard.module.css'
 interface ProjectCardProps {
   project: Project
   delay?: number
-  featured?: boolean
-  className?: string
 }
 
-export default function ProjectCard({ project, delay = 0, featured = false, className = '' }: ProjectCardProps) {
+export default function ProjectCard({ project, delay = 0 }: ProjectCardProps) {
   return (
-    <GlassCard
-      delay={delay}
-      className={`${styles.card} ${featured ? styles.featured : ''} ${className}`}
-      as="article"
-    >
+    <GlassCard delay={delay} className={styles.card} as="article">
       <Link to={`/project/${project.slug}`} className={styles.link}>
         <div className={styles.imageWrap}>
           {project.image ? (

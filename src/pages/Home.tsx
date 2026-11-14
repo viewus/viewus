@@ -5,7 +5,6 @@ import Hero from '../components/sections/Hero'
 import About from '../components/sections/About'
 import Services from '../components/sections/Services'
 import TechStack from '../components/sections/TechStack'
-import FeaturedProjects from '../components/sections/FeaturedProjects'
 import Process from '../components/sections/Process'
 import Contact from '../components/sections/Contact'
 import { site } from '../data'
@@ -32,7 +31,6 @@ export default function Home() {
       <About />
       <Services />
       <TechStack />
-      <FeaturedProjects />
       <Process />
       <Contact />
     </PageLayout>

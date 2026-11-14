@@ -30,7 +30,7 @@
   padding: 1rem 1.5rem;
   border-radius: var(--radius-full);
   background: var(--color-surface-elevated);
-  border: 1px solid var(--color-border-strong);
+  border: 1.5px solid var(--color-text);
   color: var(--color-text);
   font-size: 1rem;
   font-weight: 600;
@@ -38,15 +38,14 @@
 }
 
 .primaryLink:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-primary-strong);
-  box-shadow: var(--shadow-glow);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-flat-sm);
 }
 
 .whatsapp {
-  background: var(--gradient-brand);
-  color: #04070d;
-  border-color: transparent;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  border-color: var(--color-text);
 }
 
 .social {

@@ -26,9 +26,9 @@
 }
 
 .filterActive {
-  color: #04070d;
-  background: var(--gradient-brand);
-  border-color: transparent;
+  color: var(--color-accent-ink);
+  background: var(--color-accent);
+  border-color: var(--color-text);
 }
 
 .grid {

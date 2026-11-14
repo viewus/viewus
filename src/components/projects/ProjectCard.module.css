@@ -13,25 +13,6 @@
   color: inherit;
 }
 
-.featured .imageWrap {
-  flex: 1;
-  min-height: 220px;
-}
-
-.featured .imageWrap img,
-.featured .imageWrap > div {
-  height: 100%;
-  aspect-ratio: auto;
-}
-
-.featured .title {
-  font-size: 1.5rem;
-}
-
-.featured .overview {
-  -webkit-line-clamp: 4;
-}
-
 .imageWrap {
   position: relative;
   margin: 0.75rem 0.75rem 0;
@@ -50,9 +31,8 @@
   left: 0.75rem;
   padding: 0.3rem 0.7rem;
   border-radius: var(--radius-full);
-  background: rgba(10, 14, 22, 0.65);
-  backdrop-filter: blur(6px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: #161310;
+  border: 1.5px solid #faf6ed;
   font-size: 0.72rem;
   font-weight: 600;
   color: #fff;
