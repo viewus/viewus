@@ -14,7 +14,7 @@ interface SmartLinkProps {
 
 /**
  * Resolves the three href shapes used in the JSON content:
- *  - "#/projects"  -> client-side route (react-router Link)
+ *  - "#/"          -> client-side route (react-router Link)
  *  - "#contact"    -> smooth-scroll to an in-page section (navigating home first if needed)
  *  - "https://..."  -> external link
  */

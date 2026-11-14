@@ -8,11 +8,11 @@
   "resumeUrl": "#",
   "hero": {
     "eyebrow": "Freelance Web Developer",
-    "headline": "I Build Websites & Web Apps — Exactly The Way You Need Them.",
-    "description": "Need a website or web app for your business? I design, build, and launch it myself — fast, reliable, and made to fit exactly what you need. No confusing tech jargon, no rigid templates. Just a site that works.",
-    "primaryCta": { "label": "View My Work", "href": "#/projects" },
-    "secondaryCta": { "label": "Hire Me for Your Project", "href": "#contact" },
-    "tertiaryCta": { "label": "Explore Services", "href": "#services" }
+    "headline": "Need A Website Or Web App For Your Business?",
+    "description": "I design, build, and launch it myself — fast, reliable, and made to fit exactly what you need. No confusing tech jargon, no rigid templates. Just a site that works.",
+    "primaryCta": { "label": "Hire Me for Your Project", "href": "#contact" },
+    "secondaryCta": { "label": "See What I Offer", "href": "#services" },
+    "tertiaryCta": { "label": "About Me", "href": "#about" }
   },
   "about": {
     "heading": "A freelance developer who builds your site exactly how you want it.",

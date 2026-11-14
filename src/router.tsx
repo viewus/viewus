@@ -3,8 +3,6 @@ import { lazy, Suspense, useEffect } from 'react'
 import Home from './pages/Home'
 import { initAnalytics, trackPageview } from './utils/analytics'
 
-const Projects = lazy(() => import('./pages/Projects'))
-const ProjectDetail = lazy(() => import('./pages/ProjectDetail'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
 function ScrollToTop() {
@@ -44,8 +42,6 @@ export default function AppRouter() {
       <Suspense fallback={null}>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/project/:slug" element={<ProjectDetail />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>

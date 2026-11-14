@@ -58,24 +58,6 @@ export interface TechCategory {
   items: TechItem[]
 }
 
-export type ProjectCategory = 'Web Development' | 'DevOps' | 'Cloud Infrastructure' | 'Full-Stack Applications'
-
-export interface Project {
-  slug: string
-  title: string
-  category: ProjectCategory
-  overview: string
-  problem: string
-  solution: string
-  architecture: string
-  tech: string[]
-  features: string[]
-  image?: string
-  liveUrl?: string
-  repoUrl?: string
-  featured: boolean
-}
-
 export interface ProcessStep {
   step: number
   title: string

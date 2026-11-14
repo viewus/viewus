@@ -136,3 +136,31 @@
     grid-column: span 1;
   }
 }
+
+@media (max-width: 600px) {
+  .header {
+    gap: 0.7rem;
+    padding: 1.25rem 1.25rem;
+  }
+
+  .iconWrap {
+    width: 40px;
+    height: 40px;
+  }
+
+  .count {
+    display: none;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .summary {
+    font-size: 0.85rem;
+  }
+
+  .items {
+    padding: 0 1.25rem 1.25rem;
+  }
+}

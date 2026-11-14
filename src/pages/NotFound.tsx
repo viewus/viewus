@@ -6,7 +6,11 @@ import styles from './NotFound.module.css'
 
 export default function NotFound() {
   return (
-    <PageLayout title={`Page Not Found — ${site.name}`} description="The page you're looking for doesn't exist.">
+    <PageLayout
+      title={`Page Not Found — ${site.name}`}
+      description="The page you're looking for doesn't exist."
+      noindex
+    >
       <section className={styles.section}>
         <Container className={styles.inner}>
           <span className={styles.code}>404</span>
@@ -18,8 +22,8 @@ export default function NotFound() {
             <SmartLink href="#/" variant="primary">
               Back to Home
             </SmartLink>
-            <SmartLink href="#/projects" variant="secondary">
-              View Projects
+            <SmartLink href="#contact" variant="secondary">
+              Contact Me
             </SmartLink>
           </div>
         </Container>

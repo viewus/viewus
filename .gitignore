@@ -3,7 +3,7 @@ node_modules/
 
 # Build output — the real deployed output is docs/, which IS committed to
 # main (GitHub Pages serves main:/docs). `dist/` only exists if someone runs
-# a plain `vite build` without the project's outDir override; keep it ignored.
+# a plain `vite build` without this project's outDir override; keep it ignored.
 dist/
 dist-ssr/
 
