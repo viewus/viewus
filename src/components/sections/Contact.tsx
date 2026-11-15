@@ -1,20 +1,15 @@
-import { FaGithub, FaLinkedin, FaEnvelope, FaWhatsapp } from 'react-icons/fa'
+import { FaEnvelope, FaWhatsapp } from 'react-icons/fa'
 import { site } from '../../data'
 import Container from '../common/Container'
 import SectionHeading from '../common/SectionHeading'
 import GlassCard from '../common/GlassCard'
+import SectionPattern from '../common/SectionPattern'
 import styles from './Contact.module.css'
-
-const SOCIAL_ICONS: Record<string, React.ComponentType<{ size?: number }>> = {
-  github: FaGithub,
-  linkedin: FaLinkedin,
-  email: FaEnvelope,
-  whatsapp: FaWhatsapp,
-}
 
 export default function Contact() {
   return (
     <section id="contact" className={styles.section}>
+      <SectionPattern name="yagasuri" />
       <Container>
         <SectionHeading
           eyebrow="Contact"
@@ -22,31 +17,38 @@ export default function Contact() {
           description="Tell me what you're building — email or WhatsApp works best, and I'll get back to you quickly."
         />
 
-        <GlassCard className={styles.card}>
-          <p className={styles.location}>{site.location}</p>
-
-          <div className={styles.primaryLinks}>
-            <a href={`mailto:${site.email}`} className={styles.primaryLink}>
-              <FaEnvelope size={20} />
-              <span>{site.email}</span>
-            </a>
-            <a href={site.whatsapp} target="_blank" rel="noreferrer" className={`${styles.primaryLink} ${styles.whatsapp}`}>
-              <FaWhatsapp size={20} />
-              <span>Message on WhatsApp</span>
-            </a>
+        <div className={styles.wrap}>
+          <div className={styles.availability}>
+            <span className={styles.dot} />
+            Available for new projects
           </div>
 
-          <div className={styles.social}>
-            {site.social.map((s) => {
-              const Icon = SOCIAL_ICONS[s.icon]
-              return (
-                <a key={s.label} href={s.url} target="_blank" rel="noreferrer" aria-label={s.label} className={styles.socialLink}>
-                  {Icon ? <Icon size={18} /> : s.label}
-                </a>
-              )
-            })}
+          <div className={styles.grid}>
+            <GlassCard className={styles.tile}>
+              <a href={`mailto:${site.email}`} className={styles.tileLink}>
+                <span className={styles.iconWrap}>
+                  <FaEnvelope size={22} />
+                </span>
+                <span className={styles.tileBody}>
+                  <span className={styles.tileLabel}>Email</span>
+                  <span className={styles.tileValue}>{site.email}</span>
+                </span>
+              </a>
+            </GlassCard>
+
+            <GlassCard className={styles.tile} delay={0.08}>
+              <a href={site.whatsapp} target="_blank" rel="noreferrer" className={styles.tileLink}>
+                <span className={`${styles.iconWrap} ${styles.whatsappIcon}`}>
+                  <FaWhatsapp size={22} />
+                </span>
+                <span className={styles.tileBody}>
+                  <span className={styles.tileLabel}>WhatsApp</span>
+                  <span className={styles.tileValue}>Message me directly</span>
+                </span>
+              </a>
+            </GlassCard>
           </div>
-        </GlassCard>
+        </div>
       </Container>
     </section>
   )

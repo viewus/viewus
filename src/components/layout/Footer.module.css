@@ -1,7 +1,8 @@
 .footer {
-  border-top: 1px solid var(--color-border);
-  padding-block: 3.5rem 2rem;
-  margin-top: clamp(2rem, 4vw, 3.5rem);
+  position: relative;
+  isolation: isolate;
+  border-top: 1.5px solid var(--color-border-strong);
+  padding-block: 3rem;
   background: var(--color-bg-alt);
 }
 
@@ -10,8 +11,6 @@
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 2rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid var(--color-border);
 }
 
 .logo {
@@ -65,12 +64,8 @@
   transform: translateY(-2px);
 }
 
-.bottom {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.5rem;
-  padding-top: 1.5rem;
-  font-size: 0.82rem;
-  color: var(--color-text-faint);
+@media (max-width: 680px) {
+  .footer {
+    padding-bottom: 6.5rem;
+  }
 }

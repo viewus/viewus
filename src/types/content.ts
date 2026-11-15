@@ -34,6 +34,14 @@ export interface NavItem {
   href: string
 }
 
+export type PageSlug = 'about' | 'services' | 'technologies' | 'process' | 'contact'
+
+export interface PageMeta {
+  slug: PageSlug
+  title: string
+  description: string
+}
+
 export interface ServiceItem {
   title: string
   description: string

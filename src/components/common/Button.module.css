@@ -46,7 +46,7 @@
 }
 
 .ghost {
-  background: transparent;
+  background: var(--color-bg);
   color: var(--color-text-muted);
   border-color: var(--color-border);
 }

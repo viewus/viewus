@@ -1,9 +1,11 @@
 .main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
   padding-top: var(--nav-clearance);
 }
 
-@media (max-width: 680px) {
-  .main {
-    padding-bottom: 5rem;
-  }
+/* On short pages (e.g. /contact) the section fills the space so the footer sits at the bottom. */
+.main > section:only-of-type {
+  flex: 1;
 }

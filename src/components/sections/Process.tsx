@@ -1,12 +1,14 @@
-import { motion } from 'framer-motion'
 import { process } from '../../data'
+import TiltBox from '../common/TiltBox'
 import Container from '../common/Container'
 import SectionHeading from '../common/SectionHeading'
+import SectionPattern from '../common/SectionPattern'
 import styles from './Process.module.css'
 
 export default function Process() {
   return (
     <section id="process" className={styles.section}>
+      <SectionPattern name="shippo" />
       <Container>
         <SectionHeading
           eyebrow="Process"
@@ -16,9 +18,10 @@ export default function Process() {
 
         <ol className={styles.timeline}>
           {process.map((step, i) => (
-            <motion.li
+            <TiltBox
+              as="li"
               key={step.step}
-              className={`${styles.step} ${i === 0 || i === process.length - 1 ? styles.wide : ''}`}
+              className={`${styles.step} ${i === 0 || i === 3 || i === process.length - 1 ? styles.wide : ''}`}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
@@ -29,7 +32,7 @@ export default function Process() {
                 <h3 className={styles.title}>{step.title}</h3>
                 <p className={styles.description}>{step.description}</p>
               </div>
-            </motion.li>
+            </TiltBox>
           ))}
         </ol>
       </Container>

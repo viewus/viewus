@@ -26,6 +26,25 @@ body {
   flex-direction: column;
 }
 
+/* Each section is its own stacking context so its SectionPattern (z-index: -1)
+   paints above the section background but behind the content. */
+main > section {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Alternate page sections sit on a tinted band with ink rules, so each section
+   reads as its own block. */
+main > section:nth-of-type(even) {
+  background: var(--color-band);
+  border-block: 1.5px solid var(--color-border-strong);
+}
+
+/* The footer draws its own top rule; avoid a doubled line where they meet. */
+main > section:last-of-type {
+  border-bottom: 0;
+}
+
 h1,
 h2,
 h3,
@@ -84,14 +103,8 @@ select {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  /* Decorative motion stays on (calmer where noted); only smooth scrolling is dropped. */
   html {
     scroll-behavior: auto;
-  }
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.001ms !important;
   }
 }

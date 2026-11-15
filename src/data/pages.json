@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "about",
+    "title": "About",
+    "description": "About Akhilesh Ravuri — a software developer who works one-on-one with you to design, build, and launch fully custom websites and web apps."
+  },
+  {
+    "slug": "services",
+    "title": "Services",
+    "description": "Custom website and web app development, backend development (Node.js, Python, Django, PHP), DevOps, cloud hosting, and complete software solutions."
+  },
+  {
+    "slug": "technologies",
+    "title": "Technologies",
+    "description": "The tools Akhilesh Ravuri builds with: React, TypeScript, Node.js, Django, PHP, Python, databases, Docker, Kubernetes, AWS, and AI integrations."
+  },
+  {
+    "slug": "process",
+    "title": "Process",
+    "description": "A clear, step-by-step development process — from requirement analysis and architecture to deployment, hosting, and long-term maintenance."
+  },
+  {
+    "slug": "contact",
+    "title": "Contact",
+    "description": "Hire Akhilesh Ravuri for your next website or web app. Reach out by email or WhatsApp — available for freelance projects."
+  }
+]

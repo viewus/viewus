@@ -4,6 +4,7 @@
   --color-bg-alt: #efebe1;
   --color-surface: #fdfbf6;
   --color-surface-elevated: #ffffff;
+  --color-band: rgba(22, 19, 16, 0.04);
   --color-border: rgba(22, 19, 16, 0.14);
   --color-border-strong: rgba(22, 19, 16, 0.26);
 
@@ -17,6 +18,7 @@
   --color-primary-strong: #e8690c;
   --color-accent: #e8690c;
   --color-accent-ink: #fffaf3;
+  --color-indigo: #24467a;
   --color-warning: #b8530a;
 
   /* Typography */
@@ -53,6 +55,7 @@
   --color-bg-alt: #1c1a15;
   --color-surface: #1f1d18;
   --color-surface-elevated: #262319;
+  --color-band: rgba(250, 246, 237, 0.035);
   --color-border: rgba(250, 246, 237, 0.14);
   --color-border-strong: rgba(250, 246, 237, 0.26);
 
@@ -64,6 +67,7 @@
   --color-primary-strong: #ff8a3d;
   --color-accent: #ff8a3d;
   --color-accent-ink: #171310;
+  --color-indigo: #7fa2d6;
 
   --shadow-flat-sm: 3px 3px 0 0 var(--color-text);
   --shadow-flat: 5px 5px 0 0 var(--color-text);

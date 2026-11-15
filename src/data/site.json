@@ -1,18 +1,18 @@
 {
   "name": "Akhilesh Ravuri",
-  "role": "Freelance Web Developer",
+  "role": "Software Developer",
   "tagline": "Complete technology solutions, from architecture to production.",
-  "location": "Available for remote & on-site engagements worldwide",
+  "location": "Remote & on-site engagements worldwide",
   "email": "akhileshravuri2001.freelancing@gmail.com",
   "whatsapp": "https://wa.me/917095643856?text=Hi%20Akhilesh%2C%20I%27d%20like%20to%20discuss%20a%20project.",
   "resumeUrl": "#",
   "hero": {
-    "eyebrow": "Freelance Web Developer",
+    "eyebrow": "Software Developer · Available for freelance projects",
     "headline": "Need A Website Or Web App For Your Business?",
     "description": "I design, build, and launch it myself — fast, reliable, and made to fit exactly what you need. No confusing tech jargon, no rigid templates. Just a site that works.",
-    "primaryCta": { "label": "Hire Me for Your Project", "href": "#contact" },
-    "secondaryCta": { "label": "See What I Offer", "href": "#services" },
-    "tertiaryCta": { "label": "About Me", "href": "#about" }
+    "primaryCta": { "label": "Hire Me for Your Project", "href": "/contact" },
+    "secondaryCta": { "label": "See What I Offer", "href": "/services" },
+    "tertiaryCta": { "label": "About Me", "href": "/about" }
   },
   "about": {
     "heading": "A freelance developer who builds your site exactly how you want it.",

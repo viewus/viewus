@@ -1,12 +1,13 @@
-# Akhilesh Ravuri — Freelance Web Developer Portfolio
+# Akhilesh Ravuri — Software Developer Portfolio
 
-A personal portfolio and client-facing application for **Akhilesh Ravuri**, a freelance web developer. The site presents services, technical skills, and a direct way to get hired — built with React, TypeScript, and Vite, and deployed on GitHub Pages.
+A personal portfolio and client-facing application for **Akhilesh Ravuri**, a software developer available for freelance projects. The site presents services, technical skills, and a direct way to get hired — built with React, TypeScript, and Vite, and deployed on GitHub Pages.
 
 ## Tech stack
 
 - React 18 + TypeScript + Vite
-- `react-router-dom` (`HashRouter`) — the server only ever needs to serve one URL, so direct links and page refreshes always work on GitHub Pages
-- `framer-motion` for scroll/entrance animations and the cursor-reactive hero background
+- `react-router-dom` (`BrowserRouter`) — clean, crawlable URLs: `/`, `/about/`, `/services/`, `/technologies/`, `/process/`, `/contact/`
+- `three` + `@react-three/fiber` for the 3D hero scene (lazy-loaded into its own chunk, so it never delays first paint; static when the visitor prefers reduced motion)
+- `framer-motion` for scroll/entrance animations (including the 3D flip-in on cards and headings)
 - `react-icons` for technology and contact icons
 - `react-helmet-async` for per-page SEO metadata (title, canonical, Open Graph, Twitter Card, JSON-LD)
 - Plain CSS Modules (no CSS framework), with a single flat "ink & paper" design-token system — no gradients, no glassmorphism/blur
@@ -66,11 +67,20 @@ git push
 
 **One-time GitHub setting:** Settings → Pages → Source → "Deploy from a branch" → branch `main`, folder **`/docs`** (not `/ (root)`). The `/docs` folder option is what GitHub Pages serves at the site root — a plain committed `dist/` or `/ (root)` on `main` would instead be served nested under an extra path segment and 404 on every asset.
 
-### Base path
+### Building for the `viewus.github.io` domain root
 
-`vite.config.ts` sets `base: '/viewus/'`, matching this repo's current GitHub Pages URL (`https://viewus.github.io/viewus/`). If the repo is ever renamed to `viewus.github.io` (so the site serves at the domain root), change `base` to `'/'` and update the hardcoded `/viewus/` references in `index.html`, `public/robots.txt`, `public/sitemap.xml`, and `SITE_URL` in `src/components/layout/PageLayout.tsx`.
+All asset paths are relative (`base: './'`), so a build works from **any** location — the domain root, a `/viewus/` sub-path, or a plain folder. The two build commands only differ in the absolute URL used for SEO (canonical, Open Graph, `robots.txt`, `sitemap.xml`):
+
+```bash
+npm run build        # SEO URLs -> https://viewus.github.io/viewus/   (output: docs/)
+npm run build:root   # SEO URLs -> https://viewus.github.io/          (output: dist-root/)
+```
+
+To publish the `viewus.github.io` repo, copy the **contents** of `dist-root/` into that repo's root, commit, and push. Its Pages source should be `main` → `/ (root)`. When copying over an older build, delete the old `assets/` files first; the build gives every file a new hashed name, so stale files would otherwise pile up.
 
 ## Notes
 
-- Routing uses `HashRouter` specifically so that hitting the URL directly, or refreshing the page, always works on GitHub Pages — the server only ever sees `/viewus/`, and anything after `#` is resolved entirely client-side.
+- Routes are listed in `src/data/pages.json` (slug, title, description). At build time `vite.config.ts` writes a real `<slug>/index.html` for each one (with its own title and description), so opening `/about/` directly or refreshing returns a normal page, not a GitHub 404. Adding a page = add an entry there and a matching section in `src/pages/SectionPage.tsx`.
+- A `404.html` is generated for unknown URLs; it loads the app, which shows the custom "page not found" screen (marked `noindex`).
+- `robots.txt` and `sitemap.xml` are generated at build time (in `vite.config.ts`), not kept in `public/`, so they always carry the right URL for the build target. The sitemap lists the home page and every route.
 - `docs/` is the real deployed output and **is** committed. A plain `dist/` is gitignored — it only appears if someone runs a bare `vite build` without this project's `outDir` override.

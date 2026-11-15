@@ -5,6 +5,7 @@ import { services } from '../../data'
 import Container from '../common/Container'
 import SectionHeading from '../common/SectionHeading'
 import GlassCard from '../common/GlassCard'
+import SectionPattern from '../common/SectionPattern'
 import styles from './Services.module.css'
 
 const ICONS: Record<string, React.ComponentType<{ size?: number }>> = {
@@ -20,6 +21,7 @@ export default function Services() {
 
   return (
     <section id="services" className={styles.section}>
+      <SectionPattern name="kikko" />
       <Container>
         <SectionHeading
           eyebrow="Services"

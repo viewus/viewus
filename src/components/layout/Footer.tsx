@@ -2,6 +2,7 @@ import { FaGithub, FaLinkedin, FaEnvelope, FaWhatsapp } from 'react-icons/fa'
 import { nav, site } from '../../data'
 import Container from '../common/Container'
 import SmartLink from '../common/SmartLink'
+import SectionPattern from '../common/SectionPattern'
 import styles from './Footer.module.css'
 
 const ICONS: Record<string, React.ComponentType<{ size?: number }>> = {
@@ -14,6 +15,7 @@ const ICONS: Record<string, React.ComponentType<{ size?: number }>> = {
 export default function Footer() {
   return (
     <footer className={styles.footer}>
+      <SectionPattern name="seigaiha" />
       <Container className={styles.inner}>
         <div className={styles.top}>
           <div>
@@ -39,10 +41,6 @@ export default function Footer() {
               )
             })}
           </div>
-        </div>
-
-        <div className={styles.bottom}>
-          <span>© {new Date().getFullYear()} {site.name}. All rights reserved.</span>
         </div>
       </Container>
     </footer>

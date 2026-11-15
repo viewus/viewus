@@ -19,10 +19,10 @@ export default function NotFound() {
             The page you're looking for may have been moved or never existed. Let's get you back on track.
           </p>
           <div className={styles.actions}>
-            <SmartLink href="#/" variant="primary">
+            <SmartLink href="/" variant="primary">
               Back to Home
             </SmartLink>
-            <SmartLink href="#contact" variant="secondary">
+            <SmartLink href="/contact" variant="secondary">
               Contact Me
             </SmartLink>
           </div>

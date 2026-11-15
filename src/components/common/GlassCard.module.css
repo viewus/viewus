@@ -4,11 +4,10 @@
   border: 1.5px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: clamp(1.5rem, 3vw, 2.25rem);
-  transition: border-color var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
 }
 
 .card:hover {
   border-color: var(--color-text);
-  transform: translate(-3px, -3px);
   box-shadow: var(--shadow-flat-sm);
 }

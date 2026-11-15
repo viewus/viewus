@@ -20,7 +20,8 @@
       { "name": "Express", "icon": "SiExpress" },
       { "name": "PHP", "icon": "SiPhp" },
       { "name": "WordPress", "icon": "SiWordpress" },
-      { "name": "Python", "icon": "SiPython" }
+      { "name": "Python", "icon": "SiPython" },
+      { "name": "Django", "icon": "SiDjango" }
     ]
   },
   {
@@ -78,6 +79,15 @@
       { "name": "GitHub", "icon": "SiGithub" },
       { "name": "VS Code", "icon": "VscVscode" },
       { "name": "Postman", "icon": "SiPostman" }
+    ]
+  },
+  {
+    "id": "ai",
+    "title": "AI & LLMs",
+    "items": [
+      { "name": "ChatGPT", "icon": "TbBrandOpenai" },
+      { "name": "Gemini", "icon": "SiGooglegemini" },
+      { "name": "Sarvam AI", "icon": "FiCpu" }
     ]
   }
 ]

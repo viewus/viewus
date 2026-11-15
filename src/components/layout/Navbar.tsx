@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { FiHome, FiUser, FiLayers, FiCpu, FiBriefcase, FiMap, FiMail } from 'react-icons/fi'
+import { FiHome, FiUser, FiLayers, FiCpu, FiMap, FiMail } from 'react-icons/fi'
 import { nav, site } from '../../data'
-import { useScrollSpy } from '../../hooks/useScrollSpy'
 import SmartLink from '../common/SmartLink'
 import ThemeToggle from '../common/ThemeToggle'
 import styles from './Navbar.module.css'
@@ -13,16 +12,13 @@ const NAV_ICONS: Record<string, React.ComponentType<{ size?: number }>> = {
   About: FiUser,
   Services: FiLayers,
   Technologies: FiCpu,
-  Projects: FiBriefcase,
   Process: FiMap,
   Contact: FiMail,
 }
 
 export default function Navbar() {
   const location = useLocation()
-  const isHome = location.pathname === '/'
-  const sectionIds = nav.map((item) => item.href.replace('#', ''))
-  const activeId = useScrollSpy(isHome ? sectionIds : [])
+  const currentPath = location.pathname.replace(/\/+$/, '') || '/'
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
 
@@ -47,19 +43,19 @@ export default function Navbar() {
   return (
     <header className={`${styles.navbar} ${scrolled ? styles.scrolled : ''}`}>
       <div className={styles.inner}>
-        <SmartLink href="#home" className={styles.logo}>
+        <SmartLink href="/" className={styles.logo}>
           <span className={styles.logoMark}>AR</span>
           <span className={styles.logoText}>{site.name}</span>
         </SmartLink>
 
         <nav className={styles.links}>
           {nav.map((item) => {
-            const id = item.href.replace('#', '')
+            const isActive = currentPath === item.href
             return (
               <SmartLink
                 key={item.href}
                 href={item.href}
-                className={`${styles.link} ${isHome && activeId === id ? styles.active : ''}`}
+                className={`${styles.link} ${isActive ? styles.active : ''}`}
               >
                 {item.label}
               </SmartLink>
@@ -69,7 +65,7 @@ export default function Navbar() {
 
         <div className={styles.actions}>
           <ThemeToggle />
-          <SmartLink href="#contact" variant="primary" className={styles.cta}>
+          <SmartLink href="/contact" variant="primary" className={styles.cta}>
             Let's Talk
           </SmartLink>
 
@@ -97,7 +93,7 @@ export default function Navbar() {
           >
             <nav className={styles.mobileLinks}>
               {nav.map((item, i) => {
-                const id = item.href.replace('#', '')
+                const isActive = currentPath === item.href
                 const Icon = NAV_ICONS[item.label]
                 return (
                   <motion.div
@@ -108,7 +104,7 @@ export default function Navbar() {
                   >
                     <SmartLink
                       href={item.href}
-                      className={`${styles.mobileLink} ${isHome && activeId === id ? styles.mobileLinkActive : ''}`}
+                      className={`${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
                       onNavigate={() => setMenuOpen(false)}
                     >
                       {Icon && <Icon size={19} />}
@@ -123,7 +119,7 @@ export default function Navbar() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3, delay: 0.05 + nav.length * 0.05 }}
             >
-              <SmartLink href="#contact" variant="primary" className={styles.mobileCta} onNavigate={() => setMenuOpen(false)}>
+              <SmartLink href="/contact" variant="primary" className={styles.mobileCta} onNavigate={() => setMenuOpen(false)}>
                 Let's Talk
               </SmartLink>
             </motion.div>

@@ -14,18 +14,18 @@ interface SmartLinkProps {
 
 /**
  * Resolves the three href shapes used in the JSON content:
- *  - "#/"          -> client-side route (react-router Link)
- *  - "#contact"    -> smooth-scroll to an in-page section (navigating home first if needed)
- *  - "https://..."  -> external link
+ *  - "/services"   -> client-side route (react-router Link, a real crawlable URL)
+ *  - "#contact"    -> smooth-scroll to a section on the home page (navigating home first if needed)
+ *  - "https://..." -> external link
  */
 export default function SmartLink({ href, children, variant, className = '', onNavigate }: SmartLinkProps) {
   const navigate = useNavigate()
   const location = useLocation()
   const classes = `${variant ? `${buttonStyles.button} ${buttonStyles[variant === 'plain' ? '' : variant] ?? ''}` : ''} ${className}`.trim()
 
-  if (href.startsWith('#/')) {
+  if (href.startsWith('/')) {
     return (
-      <Link to={href.slice(1)} className={classes} onClick={onNavigate}>
+      <Link to={href} className={classes} onClick={onNavigate}>
         {children}
       </Link>
     )

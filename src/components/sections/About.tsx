@@ -3,11 +3,14 @@ import { FiCheckCircle } from 'react-icons/fi'
 import { site } from '../../data'
 import Container from '../common/Container'
 import SectionHeading from '../common/SectionHeading'
+import SectionPattern from '../common/SectionPattern'
+import TiltBox from '../common/TiltBox'
 import styles from './About.module.css'
 
 export default function About() {
   return (
     <section id="about" className={styles.section}>
+      <SectionPattern name="asanoha" />
       <Container>
         <SectionHeading eyebrow="About" title={site.about.heading} description={site.about.summary} />
 
@@ -26,7 +29,7 @@ export default function About() {
 
           <div className={styles.highlightGrid}>
             {site.about.highlights.map((h, i) => (
-              <motion.div
+              <TiltBox
                 key={h}
                 className={styles.highlightTile}
                 initial={{ opacity: 0, y: 20 }}
@@ -36,7 +39,7 @@ export default function About() {
               >
                 <FiCheckCircle className={styles.icon} />
                 <span>{h}</span>
-              </motion.div>
+              </TiltBox>
             ))}
           </div>
         </div>

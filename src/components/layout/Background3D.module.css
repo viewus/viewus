@@ -1,0 +1,24 @@
+.layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  animation: fadeIn 1.2s ease backwards;
+  /* Full strength at the sides, faint behind the text column so content stays readable. */
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 8%, rgba(0, 0, 0, 0.28) 24%, rgba(0, 0, 0, 0.28) 76%, #000 92%, #000 100%);
+  mask-image: linear-gradient(90deg, #000 0%, #000 8%, rgba(0, 0, 0, 0.28) 24%, rgba(0, 0, 0, 0.28) 76%, #000 92%, #000 100%);
+}
+
+@media (max-width: 640px) {
+  .layer {
+    opacity: 0.55;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}

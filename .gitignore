@@ -6,6 +6,7 @@ node_modules/
 # a plain `vite build` without this project's outDir override; keep it ignored.
 dist/
 dist-ssr/
+dist-root/
 
 # Env files
 .env

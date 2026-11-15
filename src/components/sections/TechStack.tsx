@@ -32,12 +32,18 @@ import {
   SiGit,
   SiGithub,
   SiPostman,
+  SiGooglegemini,
+  SiDjango,
 } from 'react-icons/si'
 import { FaAws } from 'react-icons/fa'
 import { VscVscode } from 'react-icons/vsc'
+import { TbBrandOpenai } from 'react-icons/tb'
+import { FiCpu } from 'react-icons/fi'
 import { techStack } from '../../data'
 import Container from '../common/Container'
 import SectionHeading from '../common/SectionHeading'
+import SectionPattern from '../common/SectionPattern'
+import TiltBox from '../common/TiltBox'
 import styles from './TechStack.module.css'
 
 type IconMap = Record<string, React.ComponentType<{ size?: number }>>
@@ -76,6 +82,10 @@ const icons: IconMap = {
   SiGithub,
   VscVscode,
   SiPostman,
+  TbBrandOpenai,
+  SiGooglegemini,
+  SiDjango,
+  FiCpu,
 }
 
 const ALL = 'all'
@@ -89,6 +99,7 @@ export default function TechStack() {
 
   return (
     <section id="technologies" className={styles.section}>
+      <SectionPattern name="key" />
       <Container>
         <SectionHeading
           eyebrow="Technologies"
@@ -126,10 +137,10 @@ export default function TechStack() {
           {items.map((tech) => {
             const Icon = icons[tech.icon]
             return (
-              <div key={tech.name} className={styles.chip}>
+              <TiltBox key={tech.name} className={styles.chip} maxDeg={16}>
                 <span className={styles.chipIcon}>{Icon && <Icon size={20} />}</span>
                 <span>{tech.name}</span>
-              </div>
+              </TiltBox>
             )
           })}
         </motion.div>
