@@ -12,6 +12,10 @@ export interface SiteConfig {
   email: string
   whatsapp: string
   resumeUrl: string
+  analytics: {
+    /** Google Tag Manager container ID (e.g. GTM-XXXXXXX). Leave empty to load no tracking. */
+    gtmId: string
+  }
   hero: {
     eyebrow: string
     headline: string

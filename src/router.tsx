@@ -4,7 +4,7 @@ import Home from './pages/Home'
 import SectionPage from './pages/SectionPage'
 import Background3D from './components/layout/Background3D'
 import { pages } from './data'
-import { initAnalytics, trackPageview } from './utils/analytics'
+import { trackPageview } from './utils/analytics'
 
 const NotFound = lazy(() => import('./pages/NotFound'))
 
@@ -31,10 +31,6 @@ function ScrollToTop() {
 
 function Analytics() {
   const location = useLocation()
-
-  useEffect(() => {
-    initAnalytics()
-  }, [])
 
   useEffect(() => {
     trackPageview(location.pathname)

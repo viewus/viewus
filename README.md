@@ -35,15 +35,15 @@ The Contact section, footer, and the floating WhatsApp button all link directly 
 
 A light/dark toggle lives in the nav. Light ("paper") is the default theme; dark is an inverted ink/paper palette. The chosen theme is remembered in `localStorage` and applied before first paint (via a small inline script in `index.html`) so there's no flash of the wrong theme. Both palettes are defined once as CSS custom properties in `src/styles/variables.css`.
 
-## Analytics (optional)
+## Analytics (Google Tag Manager)
 
-Copy `.env.example` to `.env` and set a Google Analytics 4 Measurement ID to enable tracking:
+The GTM container ID lives in `src/data/site.json`:
 
+```json
+"analytics": { "gtmId": "GTM-MJXL7L8Z" }
 ```
-VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX
-```
 
-If left unset, no analytics script is loaded at all.
+At build time the GTM snippet is added to the `<head>` of every generated page (home, each route, and `404.html`). Route changes inside the app push a `page_view` event (`page_path`, `page_location`, `page_title`) to the `dataLayer`, so GTM sees every page, not just the first load. Set `gtmId` to `""` to load no tracking at all.
 
 ## Local development
 

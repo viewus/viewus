@@ -24,6 +24,38 @@ function withMeta(html: string, title: string, description: string) {
  *  - <slug>/index.html  copy of index.html with "../" asset paths + page title/description
  *  - 404.html           fallback for unknown URLs (absolute asset paths, noindex)
  *  - sitemap.xml        home + every route
+/** Injects the Google Tag Manager snippet into <head> when site.json has an analytics.gtmId. */
+function googleTagManager(gtmId: string): Plugin {
+  return {
+    name: 'google-tag-manager',
+    transformIndexHtml() {
+      if (!/^GTM-[A-Z0-9]+$/.test(gtmId)) return []
+      return [
+        {
+          tag: 'script',
+          attrs: { async: true, src: `https://www.googletagmanager.com/gtm.js?id=${gtmId}` },
+          injectTo: 'head-prepend',
+        },
+        {
+          tag: 'script',
+          children: `
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    `,
+          injectTo: 'head-prepend',
+        },
+      ]
+    },
+  }
+}
+
+/**
+ * Emits SEO files and real HTML entry points for every route, so GitHub Pages
+ * answers /about/, /services/ ... with 200 (not 404) and crawlers can index them:
+ *  - <slug>/index.html  copy of index.html with "../" asset paths + page title/description
+ *  - 404.html           fallback for unknown URLs (absolute asset paths, noindex)
+ *  - sitemap.xml        home + every route
  *  - robots.txt
  */
 function seoFiles(siteUrl: string): Plugin {
@@ -87,7 +119,7 @@ export default defineConfig(({ mode }) => {
   const target = mode === 'root' ? TARGETS.root : TARGETS.default
   return {
     base: './',
-    plugins: [react(), seoFiles(target.siteUrl)],
+    plugins: [react(), googleTagManager(site.analytics?.gtmId ?? ''), seoFiles(target.siteUrl)],
     define: { __SITE_URL__: JSON.stringify(target.siteUrl) },
     build: {
       outDir: 'docs',
