@@ -1,51 +1,151 @@
-# Akhilesh Ravuri — Software Developer Portfolio
+<div align="center">
 
-A personal portfolio and client-facing application for **Akhilesh Ravuri**, a software developer available for freelance projects. The site presents services, technical skills, and a direct way to get hired — built with React, TypeScript, and Vite, and deployed on GitHub Pages.
+<a href="https://viewus.github.io/">
+  <img src="public/og-image.png" alt="Akhilesh Ravuri — Software Developer" width="100%" />
+</a>
 
-## Tech stack
+# Akhilesh Ravuri
 
-- React 18 + TypeScript + Vite
-- `react-router-dom` (`BrowserRouter`) — clean, crawlable URLs: `/`, `/about/`, `/services/`, `/technologies/`, `/process/`, `/contact/`
-- `three` + `@react-three/fiber` for the 3D hero scene (lazy-loaded into its own chunk, so it never delays first paint; static when the visitor prefers reduced motion)
-- `framer-motion` for scroll/entrance animations (including the 3D flip-in on cards and headings)
-- `react-icons` for technology and contact icons
-- `react-helmet-async` for per-page SEO metadata (title, canonical, Open Graph, Twitter Card, JSON-LD)
-- Plain CSS Modules (no CSS framework), with a single flat "ink & paper" design-token system — no gradients, no glassmorphism/blur
+### Software Developer · Freelance Websites, Web Apps & Cloud
 
-## All content lives in JSON — edit here, not in components
+**Complete technology solutions, from architecture to production.**
 
-Everything on the site (bio, services, tech stack, process steps, stats) is data-driven from `src/data/*.json`. To update the site's content you should almost never need to touch a `.tsx` file:
+[![Live Site](https://img.shields.io/badge/Live%20Site-viewus.github.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://viewus.github.io/)
+[![Hire Me](https://img.shields.io/badge/Hire%20Me-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akhileshravuri2001.freelancing@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/Chat-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917095643856?text=Hi%20Akhilesh%2C%20I%27d%20like%20to%20discuss%20a%20project.)
 
-| File | Controls |
+`4+ years of experience` · `30+ technologies` · `Remote & on-site, worldwide`
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm a freelance software developer who designs, builds and launches websites and web applications **myself**: no account managers, no rigid packages, no templates.
+
+You work with me directly, from the first conversation to the final deployment. I build things properly from the start: well organised, easy to update, and set up to keep running smoothly long after launch.
+
+- 🤝 **Direct, one-on-one collaboration**: you work with me, not a team
+- 🎨 **Fully custom builds**: made around your business, not a template
+- 🏗️ **End-to-end ownership**: from architecture to deployment
+- ⚙️ **Production-ready by default**: CI/CD, containers and cloud hosting are built in, not added later
+
+---
+
+## 💼 What I Offer
+
+| Service | What's included |
 |---|---|
-| `src/data/site.json` | Name, role, hero copy, About text, highlights, contact email/WhatsApp |
-| `src/data/nav.json` | Top navigation items (in-page anchors) |
-| `src/data/services.json` | The service categories and their sub-items |
-| `src/data/techStack.json` | Technology categories/icons (icon names must match an export from `react-icons/si`, `react-icons/fa`, or `react-icons/vsc` — see `TechStack.tsx` for the current icon map) |
-| `src/data/process.json` | The "How I work" step-by-step timeline |
-| `src/data/stats.json` | The animated counters in the hero |
+| 🌐 **Website & Application Development** | Custom & business websites, responsive design, React.js apps, WordPress themes & plugins, admin dashboards, CRM & client portals, e-commerce |
+| 🧩 **Backend Development** | Node.js, Python, Django and PHP backends, REST APIs, database architecture |
+| ☁️ **DevOps & Cloud Infrastructure** | CI/CD pipelines, Jenkins, GitHub Actions, Docker, Kubernetes, AWS, Azure, Terraform, Ansible, Linux, Nginx/Apache, monitoring & logging |
+| 🚀 **Hosting & Deployment** | Hosting & VPS setup, domains & DNS, SSL, server migration, performance optimisation, security, backup & recovery |
+| 🏛️ **Architecture & Complete Solutions** | System, API & database design, authentication, multi-user apps, third-party integrations, chatbots, scalable cloud architecture |
 
-Shapes for all of the above are typed in `src/types/content.ts`, so an invalid edit will fail the TypeScript build (`npm run build`) rather than silently breaking the page.
+---
 
-## Contact
+## 🛠️ Tech Stack
 
-The Contact section, footer, and the floating WhatsApp button all link directly to email and WhatsApp (no form, no backend) — both come from `site.json`'s `email` and `whatsapp` fields. The WhatsApp link includes a pre-filled opening message.
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-## Theming
+**Backend**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-A light/dark toggle lives in the nav. Light ("paper") is the default theme; dark is an inverted ink/paper palette. The chosen theme is remembered in `localStorage` and applied before first paint (via a small inline script in `index.html`) so there's no flash of the wrong theme. Both palettes are defined once as CSS custom properties in `src/styles/variables.css`.
+**Databases**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-## Analytics (Google Tag Manager)
+**DevOps & Cloud**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
 
-The GTM container ID lives in `src/data/site.json`:
+**Infrastructure & Monitoring**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
-```json
-"analytics": { "gtmId": "GTM-MJXL7L8Z" }
+**AI & Tools**
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=chatbot&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+
+## 🔄 How I Work
+
+```
+ 1. Requirement Analysis      →  understand your goals, users and constraints
+ 2. Planning & Architecture   →  choose the right stack and data model up front
+ 3. UI/UX Design              →  clear, usable screens that fit how you work
+ 4. Frontend Development      →  responsive, clean, maintainable code
+ 5. Backend & Database        →  APIs, business logic and a solid schema
+ 6. Integration & Testing     →  verified under real conditions before release
+ 7. CI/CD Configuration       →  automated, repeatable deployments
+ 8. Deployment & Hosting      →  secure, production-ready infrastructure
+ 9. Monitoring & Maintenance  →  kept healthy and up to date after launch
 ```
 
-At build time the GTM snippet is added to the `<head>` of every generated page (home, each route, and `404.html`). Route changes inside the app push a `page_view` event (`page_path`, `page_location`, `page_title`) to the `dataLayer`, so GTM sees every page, not just the first load. Set `gtmId` to `""` to load no tracking at all.
+---
 
-## Local development
+## ✨ About This Website
+
+This portfolio is itself a showcase of how I build: fast, accessible and easy to maintain.
+
+- ⚡ **React 18 + TypeScript + Vite**, with clean, crawlable URLs for every page
+- 🎮 **3D hero scene** with Three.js / React Three Fiber, lazy-loaded so it never slows the first paint
+- 🎞️ **Smooth animations** with Framer Motion, respecting reduced-motion settings
+- 🌗 **Light & dark themes**, remembered between visits with no flash on load
+- 🔍 **SEO built in**: per-page titles and descriptions, Open Graph, JSON-LD, generated `sitemap.xml` and `robots.txt`
+- 📊 **Google Tag Manager** analytics that tracks every page view, including in-app navigation
+- 🗂️ **All content in JSON**, so the site is updated by editing data, not components
+
+---
+
+## 📬 Let's Work Together
+
+Have a project in mind? I'm available for freelance work, remote or on-site.
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/akhileshravuri2001.freelancing@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akhileshravuri2001.freelancing@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+91%207095643856-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917095643856?text=Hi%20Akhilesh%2C%20I%27d%20like%20to%20discuss%20a%20project.)
+
+**[🌐 Visit the live site →](https://viewus.github.io/)**
+
+</div>
+
+---
+
+<details>
+<summary><strong>🧑‍💻 Developer notes: run, edit and deploy this site</strong></summary>
+
+### Run locally
 
 ```bash
 npm install
@@ -54,33 +154,44 @@ npm run build     # type-check + production build to docs/
 npm run preview   # serve the production build locally
 ```
 
-## Deploying to GitHub Pages
+### Edit content (no component changes needed)
 
-The production build outputs to **`docs/`**, which is committed directly to `main` — there's no CI build step and no separate `gh-pages` branch.
+| File | Controls |
+|---|---|
+| `src/data/site.json` | Name, role, hero copy, About text, highlights, contact email/WhatsApp, analytics |
+| `src/data/nav.json` | Top navigation items |
+| `src/data/pages.json` | Routes with their page title and description |
+| `src/data/services.json` | Service categories and sub-items |
+| `src/data/techStack.json` | Technology categories and icons (names must match `react-icons/si`, `fa` or `vsc` exports) |
+| `src/data/process.json` | The "How I work" timeline |
+| `src/data/stats.json` | Animated counters in the hero |
 
-```bash
-npm run build     # writes to docs/
-git add docs
-git commit -m "Build for deploy"
-git push
+Shapes are typed in `src/types/content.ts`, so an invalid edit fails `npm run build` instead of breaking the page.
+
+### Analytics
+
+The Google Tag Manager container ID lives in `src/data/site.json`:
+
+```json
+"analytics": { "gtmId": "GTM-5PZWBZN8" }
 ```
 
-**One-time GitHub setting:** Settings → Pages → Source → "Deploy from a branch" → branch `main`, folder **`/docs`** (not `/ (root)`). The `/docs` folder option is what GitHub Pages serves at the site root — a plain committed `dist/` or `/ (root)` on `main` would instead be served nested under an extra path segment and 404 on every asset.
+At build time the snippet is added to the `<head>` of every generated page. Route changes push a `page_view` event to the `dataLayer`. Set `gtmId` to `""` to load no tracking.
 
-### Building for the `viewus.github.io` domain root
-
-All asset paths are relative (`base: './'`), so a build works from **any** location — the domain root, a `/viewus/` sub-path, or a plain folder. The two build commands only differ in the absolute URL used for SEO (canonical, Open Graph, `robots.txt`, `sitemap.xml`):
+### Deploy
 
 ```bash
 npm run build        # SEO URLs -> https://viewus.github.io/viewus/   (output: docs/)
 npm run build:root   # SEO URLs -> https://viewus.github.io/          (output: dist-root/)
 ```
 
-To publish the `viewus.github.io` repo, copy the **contents** of `dist-root/` into that repo's root, commit, and push. Its Pages source should be `main` → `/ (root)`. When copying over an older build, delete the old `assets/` files first; the build gives every file a new hashed name, so stale files would otherwise pile up.
+- **This repo:** commit `docs/` to `main`. GitHub Pages source: `main` → `/docs`.
+- **`viewus.github.io` repo:** delete its old `assets/`, copy the contents of `dist-root/` into its root, then commit and push. Pages source: `main` → `/ (root)`.
 
-## Notes
+Every route gets a real `<slug>/index.html` at build time, so direct links and refreshes return 200 instead of a GitHub 404. Unknown URLs fall back to a generated `404.html` (marked `noindex`).
 
-- Routes are listed in `src/data/pages.json` (slug, title, description). At build time `vite.config.ts` writes a real `<slug>/index.html` for each one (with its own title and description), so opening `/about/` directly or refreshing returns a normal page, not a GitHub 404. Adding a page = add an entry there and a matching section in `src/pages/SectionPage.tsx`.
-- A `404.html` is generated for unknown URLs; it loads the app, which shows the custom "page not found" screen (marked `noindex`).
-- `robots.txt` and `sitemap.xml` are generated at build time (in `vite.config.ts`), not kept in `public/`, so they always carry the right URL for the build target. The sitemap lists the home page and every route.
-- `docs/` is the real deployed output and **is** committed. A plain `dist/` is gitignored — it only appears if someone runs a bare `vite build` without this project's `outDir` override.
+</details>
+
+<div align="center">
+<sub>© Akhilesh Ravuri · Built with React, TypeScript & Vite</sub>
+</div>
