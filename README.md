@@ -10,7 +10,7 @@
 
 **Complete technology solutions, from architecture to production.**
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-viewus.github.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://viewus.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-viewus.github.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://viewus.github.io/)
 [![Hire Me](https://img.shields.io/badge/Hire%20Me-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akhileshravuri2001.freelancing@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/Chat-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917095643856?text=Hi%20Akhilesh%2C%20I%27d%20like%20to%20discuss%20a%20project.)
 
@@ -97,6 +97,18 @@ You work with me directly, from the first conversation to the final deployment. 
 
 ---
 
+## ⭐ Why Clients Hire Me
+
+| | |
+|---|---|
+| 🧑‍💻 **One person, start to finish** | The person you talk to is the person who designs, codes and launches your project. Nothing gets lost in hand-offs. |
+| 💬 **Plain language, no jargon** | I explain options and trade-offs simply, so you always know what you're paying for and why. |
+| 🚀 **Built to last** | Clean code, automated deployments and proper hosting, so your site stays fast and reliable after launch. |
+| 🔧 **Full-stack + DevOps** | Frontend, backend, databases, cloud and CI/CD: one developer who can handle the whole system. |
+| 🤝 **Support after launch** | Updates, fixes, hosting help and new features whenever you need them. |
+
+---
+
 ## 🔄 How I Work
 
 ```
@@ -113,20 +125,6 @@ You work with me directly, from the first conversation to the final deployment. 
 
 ---
 
-## ✨ About This Website
-
-This portfolio is itself a showcase of how I build: fast, accessible and easy to maintain.
-
-- ⚡ **React 18 + TypeScript + Vite**, with clean, crawlable URLs for every page
-- 🎮 **3D hero scene** with Three.js / React Three Fiber, lazy-loaded so it never slows the first paint
-- 🎞️ **Smooth animations** with Framer Motion, respecting reduced-motion settings
-- 🌗 **Light & dark themes**, remembered between visits with no flash on load
-- 🔍 **SEO built in**: per-page titles and descriptions, Open Graph, JSON-LD, generated `sitemap.xml` and `robots.txt`
-- 📊 **Google Tag Manager** analytics that tracks every page view, including in-app navigation
-- 🗂️ **All content in JSON**, so the site is updated by editing data, not components
-
----
-
 ## 📬 Let's Work Together
 
 Have a project in mind? I'm available for freelance work, remote or on-site.
@@ -136,62 +134,12 @@ Have a project in mind? I'm available for freelance work, remote or on-site.
 [![Email](https://img.shields.io/badge/akhileshravuri2001.freelancing@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akhileshravuri2001.freelancing@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+91%207095643856-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917095643856?text=Hi%20Akhilesh%2C%20I%27d%20like%20to%20discuss%20a%20project.)
 
-**[🌐 Visit the live site →](https://viewus.github.io/)**
+**[🌐 See my portfolio →](https://viewus.github.io/)**
 
 </div>
 
 ---
 
-<details>
-<summary><strong>🧑‍💻 Developer notes: run, edit and deploy this site</strong></summary>
-
-### Run locally
-
-```bash
-npm install
-npm run dev       # start the dev server
-npm run build     # type-check + production build to docs/
-npm run preview   # serve the production build locally
-```
-
-### Edit content (no component changes needed)
-
-| File | Controls |
-|---|---|
-| `src/data/site.json` | Name, role, hero copy, About text, highlights, contact email/WhatsApp, analytics |
-| `src/data/nav.json` | Top navigation items |
-| `src/data/pages.json` | Routes with their page title and description |
-| `src/data/services.json` | Service categories and sub-items |
-| `src/data/techStack.json` | Technology categories and icons (names must match `react-icons/si`, `fa` or `vsc` exports) |
-| `src/data/process.json` | The "How I work" timeline |
-| `src/data/stats.json` | Animated counters in the hero |
-
-Shapes are typed in `src/types/content.ts`, so an invalid edit fails `npm run build` instead of breaking the page.
-
-### Analytics
-
-The Google Tag Manager container ID lives in `src/data/site.json`:
-
-```json
-"analytics": { "gtmId": "GTM-5PZWBZN8" }
-```
-
-At build time the snippet is added to the `<head>` of every generated page. Route changes push a `page_view` event to the `dataLayer`. Set `gtmId` to `""` to load no tracking.
-
-### Deploy
-
-```bash
-npm run build        # SEO URLs -> https://viewus.github.io/viewus/   (output: docs/)
-npm run build:root   # SEO URLs -> https://viewus.github.io/          (output: dist-root/)
-```
-
-- **This repo:** commit `docs/` to `main`. GitHub Pages source: `main` → `/docs`.
-- **`viewus.github.io` repo:** delete its old `assets/`, copy the contents of `dist-root/` into its root, then commit and push. Pages source: `main` → `/ (root)`.
-
-Every route gets a real `<slug>/index.html` at build time, so direct links and refreshes return 200 instead of a GitHub 404. Unknown URLs fall back to a generated `404.html` (marked `noindex`).
-
-</details>
-
 <div align="center">
-<sub>© Akhilesh Ravuri · Built with React, TypeScript & Vite</sub>
+<sub>© Akhilesh Ravuri · Freelance Software Developer</sub>
 </div>
